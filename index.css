@@ -1,0 +1,118 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body - прост и чист фон */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #2c3e50;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Container - бял картон */
+.container {
+    background: white;
+    padding: 25px;
+    width: 400px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+/* Заглавие */
+h1 {
+    margin-bottom: 20px;
+    color: #2c3e50;
+    font-size: 28px;
+}
+
+/* Поле за въвеждане */
+#taskInput {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+#taskInput:focus {
+    border-color: #3498db;
+}
+
+/* Бутон за добавяне */
+#add-task {
+    margin-top: 15px;
+    width: 100%;
+    padding: 12px;
+    background: #043251;
+    border: none;
+    color: whitesmoke;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#add-task:hover {
+    background: #2980b9;
+}
+
+/* Списък със задачи */
+#task-list {
+    list-style: none;
+    margin-top: 20px;
+    text-align: left;
+}
+
+/* Всяка задача */
+#task-list li {
+    background: #f8f9fa;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #e0e0e0;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#task-list li:hover {
+    background: #e8f4fd;
+    border-color: #3498db;
+}
+
+/* Завършена задача */
+.completed {
+    text-decoration: line-through;
+    color: #999;
+    background: #f0f0f0;
+}
+
+/* Бутон за изтриване */
+.delete-btn {
+    background: #e74c3c;
+    border: none;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.delete-btn:hover {
+    background: #c0392b;
+    transform: scale(1.05);
+}
