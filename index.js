@@ -32,7 +32,7 @@ function createTaskElement(task){
 
     const deleteBtn = document.createElement('button');
     deleteBtn.classList.add('delete-btn');
-    deleteBtn.textContent = 'Delete';
+    deleteBtn.textContent = 'Изтрий';
     deleteBtn.addEventListener('click', () => {
         taskList.removeChild(listItem);
         saveTasks();
