@@ -132,8 +132,8 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 10px;
     border: 1px solid #e0e0e0;
-    cursor: pointer;
     transition: 0.2s;
 }
 
@@ -142,11 +142,46 @@ body {
     border-color: #3498db;
 }
 
+#task-list .task-text {
+    flex: 1;
+    min-width: 0;
+    text-align: left;
+    word-break: break-word;
+}
+
+#task-list .task-actions {
+    display: flex;
+    flex-shrink: 0;
+    gap: 8px;
+    align-items: center;
+}
+
 /* Завършена задача */
-.completed {
+.completed .task-text {
     text-decoration: line-through;
     color: #999;
+}
+
+#task-list li.completed {
     background: #f0f0f0;
+}
+
+/* Бутон завърши / възстанови */
+.complete-btn {
+    background: #27ae60;
+    border: none;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.complete-btn:hover {
+    background: #219a52;
+    transform: scale(1.05);
 }
 
 /* Бутон за изтриване */
